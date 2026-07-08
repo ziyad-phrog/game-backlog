@@ -11,7 +11,11 @@
     <input type="text" name="game_name" placeholder="Enter game name">
     <button type="submit">Search</button>
     </form>
-
+         <ul>
+           {% for game in games %}
+           <li>{{game['name']}}</li>  <button type="submit">Add</button>
+           {% endfor %}
+         </ul>   
     </body>
   </html>
 
