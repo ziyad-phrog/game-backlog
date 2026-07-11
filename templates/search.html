@@ -1,19 +1,33 @@
 <!DOCTYPE html>
   <<html>
     <head>
+      <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
       <title>Search Page</title>
     </head>
     
     <body>
-    <p>this gon be the search Page</p>
+    <nav>
+    <a href="/gamelist"><button type="button">Gamelist</button></a>
+    <a href="/logout"><button type="button">Log Out</button></a>
+    </nav>
+
     <form action="/search" method="POST">
-      
     <input type="text" name="game_name" placeholder="Enter game name">
     <button type="submit">Search</button>
     </form>
          <ul>
            {% for game in games %}
-           <li>{{game['name']}}</li>  <button type="submit">Add</button>
+           <li>
+            <form action="/gamelist" method="POST">
+              {{game['name']}}
+              {% if game['background_image'] %}
+                <img src="{{game['background_image']}}" alt="" style="width: 150px; height: auto; display: block; margin-bottom: 5px; border-radius: 4px;">
+              {% endif %}
+              <button type="submit">Add</button> 
+              <input type="hidden" name="game_name" value="{{game['name']}}">
+              <input type="hidden" name="game_img" value="{{game['background_image']}}">
+            </form>
+           </li>  
            {% endfor %}
          </ul>   
     </body>
