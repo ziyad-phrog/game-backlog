@@ -1,0 +1,53 @@
+th, td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+button {
+    background-color: #25262e;  /* Sleek, dark background */
+    color: #ffffff;             /* Crisp white text */
+    border: 1px solid #434554;  /* Subtle, clean border instead of the chunky default */
+    padding: 8px 16px;          /* Padding inside the button (top/bottom, left/right) */
+    border-radius: 6px;         /* Smoothly rounds the corners */
+    font-size: 14px;            
+    transition: all 0.2s ease;  /* Makes the hover transition smooth */
+}
+
+button:hover {
+    background-color: #383a47;  
+    border-color: #5c5e73;
+}
+
+
+nav a, nav form {
+    margin-right: 8px;
+}
+
+select {
+    background-color: #25262e;  
+    color: #ffffff;             
+    border: 1px solid #434554;  
+    padding: 8px 16px;          
+    border-radius: 6px;         
+    font-size: 14px;            
+    transition: all 0.2s ease;  
+}
+
+select:hover {
+    background-color: #383a47;  
+    border-color: #5c5e73;
+}
+
+input {
+     background-color: #25262e;  
+    color: #ffffff;             
+    border: 1px solid #434554;  
+    padding: 8px 16px;          
+    border-radius: 6px;         
+    font-size: 14px;            
+    transition: all 0.2s ease;  
+}
+
+input:hover {
+    background-color: #383a47;  
+    border-color: #5c5e73;
